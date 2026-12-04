@@ -23,6 +23,10 @@ Global
 		Release_Intel_XP_P4_SSE3|x64 = Release_Intel_XP_P4_SSE3|x64
 		Release_Intel_XP_P4|Win32 = Release_Intel_XP_P4|Win32
 		Release_Intel_XP_P4|x64 = Release_Intel_XP_P4|x64
+		Release_W10|Win32 = Release_W10|Win32
+		Release_W10|x64 = Release_W10|x64
+		Release_W7|Win32 = Release_W7|Win32
+		Release_W7|x64 = Release_W7|x64
 		Release_XP_P3|Win32 = Release_XP_P3|Win32
 		Release_XP_P3|x64 = Release_XP_P3|x64
 		Release_XP_P4|Win32 = Release_XP_P4|Win32
@@ -67,6 +71,14 @@ Global
 		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_Intel_XP_P4|Win32.Build.0 = Release_Intel_XP_P4|Win32
 		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_Intel_XP_P4|x64.ActiveCfg = Release_Intel_XP_P4|x64
 		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_Intel_XP_P4|x64.Build.0 = Release_Intel_XP_P4|x64
+		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_W10|Win32.ActiveCfg = Release_W10|Win32
+		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_W10|Win32.Build.0 = Release_W10|Win32
+		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_W10|x64.ActiveCfg = Release_W10|x64
+		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_W10|x64.Build.0 = Release_W10|x64
+		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_W7|Win32.ActiveCfg = Release_W7|Win32
+		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_W7|Win32.Build.0 = Release_W7|Win32
+		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_W7|x64.ActiveCfg = Release_W7|x64
+		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_W7|x64.Build.0 = Release_W7|x64
 		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_XP_P3|Win32.ActiveCfg = Release_XP_P3|Win32
 		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_XP_P3|Win32.Build.0 = Release_XP_P3|Win32
 		{3877A2BE-DDAC-4510-91EE-503F48D3A7B8}.Release_XP_P3|x64.ActiveCfg = Release_XP_P3|x64
